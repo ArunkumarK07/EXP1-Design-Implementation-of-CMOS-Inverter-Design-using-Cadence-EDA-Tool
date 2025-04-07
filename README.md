@@ -1,77 +1,50 @@
-# Ex No: 01 - Design & Implementation of CMOS Inverter Design Using Cadence EDA Tools
+Ex No: 01     Design & Implementation of CMOS Inverter Design Using Cadence EDA Tools   
 
-## Aim
-The aim is to create and simulate a CMOS inverter circuit with Cadence EDA tools, assess its key electrical properties, and explore foundational CMOS principles, including the design workflow and simulation approaches.
+Aim:
+To design and implement a CMOS inverter circuit using Cadence EDA tools, analyse its electrical characteristics, and understand the fundamental principles of CMOS technology, including the design process, layout, and simulation techniques.
 
-## Tools Required
+Tools Required:
+•	Personal Computer
+•	Cadence Virtuoso Software
 
-### Cadence EDA Suite
-- **Virtuoso Schematic Editor** (for circuit design)  
-- **Spectre Simulator** (for circuit simulation)  
+S C H E M A T I C S I M U L A T I O N - PROCEDURE FOR CREATING THE SCHEMATIC SIMULATION -Commands to get into Cadence
 
-### Process Design Kit (PDK)
-- CMOS technology library (e.g., 180nm, 45nm node)  
+1.	Right Click and open the terminal window
+2.	Type the following commands as follows and press enter.
+•	csh
+•	source /cadence/install/cshrc
+•	virtuoso 
+Procedure for Schematic simulation using Cadence
 
-### Computer System
-- Minimum **4GB RAM** and a **multi-core processor**
-
-## Procedure:
-### 1. Launch Cadence Virtuoso Environment:
-     Open the Cadence Virtuoso tool and set up the working library.
-     Create a new schematic cell view for the CMOS Inverter design.
-### 2. Schematic Design:
-    Select the NMOS and PMOS transistors from the library.
-    Connect the NMOS transistor with its source terminal to GND and its drain terminal to the output node.
-    Connect the PMOS transistor with its source terminal to VDD and its drain terminal to the same output node as NMOS.
-    Join the gate terminals of both transistors to form the input node.
-    Connect input voltage sources Vdc and Vpulse
-### 3. Simulation:
-    Check the Design for Errors and proceed for Simulation
-    Launch the Analog Design Environment (ADE).
-    Configure transient analysis for time-domain response.
-    Set the simulation parameters such as voltage sweep range and step size.
-    Use Spectre simulator to perform transient and DC analyses.
-### 4. Waveform Analysis:
-    Observe the output voltage waveform concerning the input voltage.
-
-## Circuit Diagram:
-#### 1. CMOS Inverter:
-
-![image](https://github.com/user-attachments/assets/e3e06487-52b2-4b56-9dcd-03c5c9394a4c)
+1.	Now two windows must open i) virtuoso/command interpreter window ii)”Whats New…”
+2.	Close the 2nd window
+3.	Use 1st window i.e virtuoso window (CIW) for further processing.
+i.	Create a New Library
+ii.	Create Schematic Cell view.
+iii.	Create the Symbol for schematic Cell view.
+iv.	Create the test Cell view.
+v.	Analog simulation by spectre
 
 
-#### 2. Schematic of CMOS Inverter:
+i)	Procedure for Creating New Library.
+•	File –New – Library
+•	Name: Give name for ur library Ex: VLSILAB_EXP_1
+•	Enable Attach to an existing technology library, Click OK
+•	Attach the library to the technology library gpdk045.Click OK
+ii)	Create Schematic Cell view.
+•	Go to 1st window i.e virtuoso (CIW)
+•	File-New-Cell view
+•	Setup the new file form
+	Library: Select the one you created.
+	Cell: Give the experiment name Ex: Inverter ViewSchematic
+	Type: Schematic press OK
+•	Add the required components from the libraries and make the connections.
+	Go to instance fixed menu or use shortcut key “I” from keypad to go instances
+	Click on browse. This opens the library browser
+	Now select the appropriate library for components like 
+	Gpdk45 ------------------------nmos1v, pmos1v
+	Create Input and Output pins
+	Make the connections by using fixed narrow wire key
+	Click Check and Save button
 
-   ![image](https://github.com/user-attachments/assets/cbba1a98-bb12-417f-b0ab-edd8b4c78e7e)
-
-#### 3. Transient Response Setup:
-
-![image](https://github.com/user-attachments/assets/ecdf8ecc-5dfe-404d-ba08-85b1982881cf)
-
-
-![image](https://github.com/user-attachments/assets/2611bd19-13be-4413-a662-9de3b555981d)
-
-
-
-## Output
-#### 1.Transient Analysis Output
-
-  ![image](https://github.com/user-attachments/assets/b86fd87f-7a66-47f5-bc26-2b5f4cb5679d)
-
-
-## Results:
-
-1.	Successfully designed the CMOS inverter schematic using Cadence EDA tools.
-2.	The simulation results demonstrated the correct logic operation of the inverter, where the output voltage switches between high (Vdd) and low (0V) levels, corresponding to the input voltage transitions.
-3.	The Voltage Transfer Characteristic (VTC) curve was plotted, showing the relationship between input and output voltages.
-
-
-
-
-
-
-
-
-
-
-
+![Screenshot 2025-02-28 145312](https://github.com/user-attachments/assets/ce20a5b9-d2f0-4e7b-ae64-f4a06fa68c87)
