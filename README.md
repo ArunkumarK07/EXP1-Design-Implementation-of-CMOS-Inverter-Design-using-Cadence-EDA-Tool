@@ -35,38 +35,19 @@ The aim is to create and simulate a CMOS inverter circuit with Cadence EDA tools
     Observe the output voltage waveform concerning the input voltage.
 
 ## Circuit Diagram:
-#### 1. CMOS Inverter:
+#### 1. Schematic of CMOS Inverter:
 
-![image](https://github.com/user-attachments/assets/e3e06487-52b2-4b56-9dcd-03c5c9394a4c)
-
-
-#### 2. Schematic of CMOS Inverter:
-
-   ![image](https://github.com/user-attachments/assets/cbba1a98-bb12-417f-b0ab-edd8b4c78e7e)
-
-#### 3. Transient Response Setup:
-
-![image](https://github.com/user-attachments/assets/ecdf8ecc-5dfe-404d-ba08-85b1982881cf)
+![image](https://github.com/user-attachments/assets/e1947a88-d8d1-4bc3-993b-0821448ec26e)
 
 
-![image](https://github.com/user-attachments/assets/2611bd19-13be-4413-a662-9de3b555981d)
+#### 2. Transient Response Setup:
+
+   ![image](https://github.com/user-attachments/assets/9a09fc51-75c4-4d5e-9b3c-3fdb7003e41c)
 
 
+#### 3. Voltage Transfer Characteristic (VTC)  Setup:
 
-## Output
-#### 1.Transient Analysis Output
-
-  ![image](https://github.com/user-attachments/assets/b86fd87f-7a66-47f5-bc26-2b5f4cb5679d)
-
-
-## Results:
-
-1.	Successfully designed the CMOS inverter schematic using Cadence EDA tools.
-2.	The simulation results demonstrated the correct logic operation of the inverter, where the output voltage switches between high (Vdd) and low (0V) levels, corresponding to the input voltage transitions.
-3.	The Voltage Transfer Characteristic (VTC) curve was plotted, showing the relationship between input and output voltages.
-
-
-
+  ![image](https://github.com/user-attachments/assets/21db99ed-7f51-4037-a07a-cf79830e6423)
 
 
 
