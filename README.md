@@ -56,7 +56,12 @@ The aim is to create and simulate a CMOS inverter circuit with Cadence EDA tools
 ## Output
 #### 1.Transient Analysis Output
 
-  ![image](https://github.com/user-attachments/assets/b86fd87f-7a66-47f5-bc26-2b5f4cb5679d)
+  
+  <img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/00f19ee7-3d14-4a8c-b6d2-00ca8617a397" />
+
+  <img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/9d78442f-fc2d-41be-abfe-41d778f9973b" />
+  
+
 
 
 ## Results:
